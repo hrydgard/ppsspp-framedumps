@@ -10939,30 +10939,6 @@
   "notes": []
  },
  {
-  "name": "19318 ULUS10285_0001 silent hill origin torch issue and gliches",
-  "source": "issue",
-  "issue": 19318,
-  "ppssppName": "ULUS10285_0001",
-  "gameId": "ULUS10285",
-  "gameIdSource": "header",
-  "dumpVersion": 6,
-  "pspReference": true,
-  "pspDepth": true,
-  "notes": []
- },
- {
-  "name": "19318 ULUS10285_0002 silent hill origin torch issue and gliches",
-  "source": "issue",
-  "issue": 19318,
-  "ppssppName": "ULUS10285_0002",
-  "gameId": "ULUS10285",
-  "gameIdSource": "header",
-  "dumpVersion": 6,
-  "pspReference": true,
-  "pspDepth": true,
-  "notes": []
- },
- {
   "name": "19488 ULJM05078_0001 Tokimeki Memorial Forever With you album black white screen",
   "source": "issue",
   "issue": 19488,
