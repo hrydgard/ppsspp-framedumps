@@ -14156,5 +14156,35 @@
   "pspReference": true,
   "pspDepth": true,
   "notes": []
+ },
+ {
+  "name": "NPJH50148_0001 Silent Hill Shattered Memories tree by laundromat",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "NPJH50148_0001",
+  "origin": "recorded in-game, a tree lit by the flashlight in front of a laundromat",
+  "gameId": "NPJH50148",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": [
+   "the flashlight lights the tree without its alpha test, with EQUAL skipping the see-through parts; TolerantDepthEqual lit the wall behind them"
+  ]
+ },
+ {
+  "name": "ULUS10450_0003 Silent Hill Shattered Memories opening a door",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULUS10450_0003",
+  "origin": "recorded in-game, while a door opens",
+  "gameId": "ULUS10450",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": [
+   "hardware backends need --dump-compat (TruncateBilinear); tests a stencil bit written under a partial mask after a reinterpret, and the left 128 pixels were too bright without rebuilding the stencil first"
+  ]
  }
 ]
