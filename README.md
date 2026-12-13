@@ -23,6 +23,7 @@ frametests.json              a config for PPSSPP's frametests.py, comparing agai
 KNOWN_DIFFERENCES.md         differences left for later, grouped by cause
 tools/render.py              renders every dump with PPSSPPHeadless, on the desktop or an Android device
 tools/compare.py             compares renders with the PSP references, or with each other
+tools/add_dump.py            files a new dump with its references and manifest entry
 ```
 
 The PSP references were made by replaying each dump on a PSP with pspautotests' `utils/ppdmp-playback`
@@ -209,6 +210,16 @@ New dumps can be dropped in `new/` with the name PPSSPP gave them, to be capture
 3. Add an entry to `manifest.json`, with `source` `issue` or `recorded`. The dump's version and game ID are in
    its header, right after the `PPSSPPGE` magic.
 4. Check that it isn't a duplicate: a dump that renders the same frame as one already here adds nothing.
+
+`tools/add_dump.py` does steps 1 and 3, and the copying in step 2, given the dump, its description and
+`run.py`'s `--out` directory. It reads the version and game ID from the header:
+
+```bash
+python3 tools/add_dump.py new/ULES01595_0002.ppdmp "PES 2014 match near the ball" --refs /tmp/shots \
+    --origin "recorded in-game, a match close to the ball"
+```
+
+Add `--issue N` for a dump from an issue, and `--note` for anything unusual.
 
 Two things can get in the way. A dump can be too big for the replayer, which has about 22 MB of the PSP's
 memory to hold it: then it has no reference (`pspReference` false), and a note says so. And the display can
