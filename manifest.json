@@ -14186,5 +14186,57 @@
   "notes": [
    "hardware backends need --dump-compat (TruncateBilinear); tests a stencil bit written under a partial mask after a reinterpret, and the left 128 pixels were too bright without rebuilding the stencil first"
   ]
+ },
+ {
+  "name": "ULES01595_0002 PES 2014 match near the ball",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULES01595_0002",
+  "origin": "recorded in-game, a match close to the ball",
+  "gameId": "ULES01595",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
+ },
+ {
+  "name": "ULES01595_0004 PES 2014 stadium screen and stands",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULES01595_0004",
+  "origin": "recorded in-game, pre-match view of the stadium screen and stands",
+  "gameId": "ULES01595",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
+ },
+ {
+  "name": "ULES01595_0005 PES 2014 players walking out",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULES01595_0005",
+  "origin": "recorded in-game, players walking out onto the pitch",
+  "gameId": "ULES01595",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
+ },
+ {
+  "name": "ULES01595_0006 PES 2014 kickoff",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULES01595_0006",
+  "origin": "recorded in-game, at kickoff",
+  "gameId": "ULES01595",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
  }
 ]
