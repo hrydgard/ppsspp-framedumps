@@ -14238,5 +14238,33 @@
   "pspReference": true,
   "pspDepth": true,
   "notes": []
+ },
+ {
+  "name": "23437 ULUS10249_0003 Test Drive Unlimited hills stretched over the sky",
+  "source": "issue",
+  "issue": 23437,
+  "ppssppName": "ULUS10249_0003",
+  "gameId": "ULUS10249",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": false,
+  "pspDepth": false,
+  "notes": [
+   "Recorded on 2.0, a Mali-G57 in Vulkan drew the hills over the sky"
+  ]
+ },
+ {
+  "name": "23437 ULUS10249_0004 Test Drive Unlimited road junction",
+  "source": "issue",
+  "issue": 23437,
+  "ppssppName": "ULUS10249_0004",
+  "gameId": "ULUS10249",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": false,
+  "pspDepth": false,
+  "notes": [
+   "Recorded on 1.20.4, near the same spot"
+  ]
  }
 ]
