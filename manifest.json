@@ -14266,5 +14266,39 @@
   "notes": [
    "Recorded on 1.20.4, near the same spot"
   ]
+ },
+ {
+  "name": "ULUS10428_0003 Cars Race O Rama white dust on the ground",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULUS10428_0003",
+  "origin": "recorded in-game with the software renderer, from a savestate on lap 1 where a Mali-G78 showed white dust",
+  "gameId": "ULUS10428",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": [
+   "hardware backends without clip distances, at 2x (--disable-gpu-features=clip-distance, InternalResolution 2): the flat shaded dust went to software transform and the ground's GEQUAL pass over it failed, leaving it white; fixed by clipping flat shaded draws on the CPU",
+   "replayed with run.py --display=04000000,512,3: the frame draws into 04000000 while the display still shows the previous frame at 04088000",
+   "hardware backends replay it with the right half too dark: the 565 view of the display buffer the fog pass draws into starts 480 wide, so the reinterpret copy into it misses the right half (a replay artifact, the game itself grows the view on earlier frames)"
+  ]
+ },
+ {
+  "name": "ULUS10428_0004 Cars Race O Rama checkered dust on the ground",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULUS10428_0004",
+  "origin": "recorded in-game with the software renderer, from a savestate on lap 1 where a Mali-G78 showed white dust",
+  "gameId": "ULUS10428",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": [
+   "hardware backends without clip distances, at 2x (--disable-gpu-features=clip-distance, InternalResolution 2): the flat shaded dust went to software transform and the ground's GEQUAL pass over it failed, leaving it white; fixed by clipping flat shaded draws on the CPU",
+   "replayed with run.py --display=04000000,512,3: the frame draws into 04000000 while the display still shows the previous frame at 04088000",
+   "hardware backends replay it with the right half too dark: the 565 view of the display buffer the fog pass draws into starts 480 wide, so the reinterpret copy into it misses the right half (a replay artifact, the game itself grows the view on earlier frames)"
+  ]
  }
 ]
