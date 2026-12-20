@@ -14326,5 +14326,18 @@
   "pspReference": true,
   "pspDepth": true,
   "notes": []
+ },
+ {
+  "name": "ULUS10450_0006 Silent Hill Shattered Memories flashlight lighting the street",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULUS10450_0006",
+  "origin": "recorded in-game, outdoors at night with the flashlight on a lamp post",
+  "gameId": "ULUS10450",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
  }
 ]
