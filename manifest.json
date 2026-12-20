@@ -14300,5 +14300,31 @@
    "replayed with run.py --display=04000000,512,3: the frame draws into 04000000 while the display still shows the previous frame at 04088000",
    "hardware backends replay it with the right half too dark: the 565 view of the display buffer the fog pass draws into starts 480 wide, so the reinterpret copy into it misses the right half (a replay artifact, the game itself grows the view on earlier frames)"
   ]
+ },
+ {
+  "name": "ULUS10452_0001 WWE SmackDown vs Raw 2010 front row audience",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULUS10452_0001",
+  "origin": "recorded in-game, a match; the front row is drawn into 64-pixel columns of one buffer",
+  "gameId": "ULUS10452",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
+ },
+ {
+  "name": "ULJM05085_0001 Mobile Train Simulator Keisei HUD text over video",
+  "source": "recorded",
+  "issue": null,
+  "ppssppName": "ULJM05085_0001",
+  "origin": "recorded in-game, driving, HUD over the video",
+  "gameId": "ULJM05085",
+  "gameIdSource": "header",
+  "dumpVersion": 6,
+  "pspReference": true,
+  "pspDepth": true,
+  "notes": []
  }
 ]
